@@ -1,0 +1,5 @@
+numbers = [10,20,40,10,20,50]
+
+unuque_numbers = list(set(numbers))
+print(unuque_numbers)
+print(numbers )
